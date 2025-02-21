@@ -9,11 +9,21 @@ https://aka.ms/wslinstall
 In powershell admin
 * wsl --install
 
+Restart Computer, enable virtualization in BIOS
 
 Install Rancher Desktop:
 https://rancherdesktop.io/
 
 Clone this repository:
 git@github.com:inertiator/rtep-devcontainer.git
+
+https://code.visualstudio.com/docs/devcontainers/tutorial
+
+Install Dev Containers Extension
+Install WSL Extension
+
+
+
+
 
 
