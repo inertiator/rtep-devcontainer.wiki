@@ -5,6 +5,11 @@ Welcome to the rtep-devcontainer wiki!
 Install VS Code System:
 https://code.visualstudio.com/download
 
+https://aka.ms/wslinstall
+In powershell admin
+* wsl --install
+
+
 Install Rancher Desktop:
 https://rancherdesktop.io/
 
