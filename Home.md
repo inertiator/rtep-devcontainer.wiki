@@ -19,6 +19,12 @@ git@github.com:inertiator/rtep-devcontainer.git
 
 https://code.visualstudio.com/docs/devcontainers/tutorial
 
+https://github.com/devcontainers/images/tree/main/src/rust
+
+https://code.visualstudio.com/docs/devcontainers/create-dev-container
+
+
+
 Install Dev Containers Extension
 Install WSL Extension
 
