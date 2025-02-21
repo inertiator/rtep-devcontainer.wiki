@@ -29,6 +29,8 @@ Install Dev Containers Extension
 Install WSL Extension
 
 
+Open dev container repo in VS Code and Rebuild and Reopen in Container
+
 
 
 
